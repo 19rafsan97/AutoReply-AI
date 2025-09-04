@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoReply AI - Automated Customer Service Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .hover-grow {
+            transition: transform 0.2s ease-in-out;
+        }
+
+        .hover-grow:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body class="font-sans antialiased text-gray-800 bg-gray-50">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-sm p-4 sticky top-0 z-50">
+        <nav class="container mx-auto flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-indigo-700">AutoReply AI</a>
+            <div class="space-x-4 hidden md:block">
+                <a href="#features" class="text-gray-600 hover:text-indigo-700">Features</a>
+                <a href="#how-it-works" class="text-gray-600 hover:text-indigo-700">How It Works</a>
+                <a href="#pricing" class="text-gray-600 hover:text-indigo-700">Pricing</a>
+                <a href="#contact" class="text-gray-600 hover:text-indigo-700">Contact</a>
+            </div>
+            <a href="#"
+                class="bg-indigo-600 text-white px-4 py-2 rounded-md hover:bg-indigo-700 transition duration-300 hidden md:block">Sign
+                In</a>
+            <button class="md:hidden text-gray-600 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7">
+                    </path>
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-indigo-700 to-purple-600 text-white py-20 md:py-32">
+        <div class="container mx-auto text-center px-4">
+            <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-6">Automate Your Customer Service, Delight
+                Your Customers</h1>
+            <p class="text-lg md:text-xl mb-10 max-w-2xl mx-auto">AutoReply AI automates customer service inquiries
+                using advanced AI agents, saving you time and boosting satisfaction.</p>
+            <a href="#pricing"
+                class="bg-white text-indigo-700 px-8 py-4 rounded-full text-lg font-semibold hover:bg-gray-100 hover-grow shadow-lg transition duration-300">Get
+                Started for Free</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Powerful Features Designed for Your Success
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div
+                    class="flex flex-col items-center text-center p-6 bg-gray-50 rounded-lg shadow-sm hover:shadow-md transition duration-300 hover-grow">
+                    <div class="p-3 bg-indigo-100 rounded-full mb-4">
+                        <svg class="w-8 h-8 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9 12l2 2 4-4m5.618-4.276a1.001 1.001 0 00-1.29.049L12 10.66l-2.296-2.296a1.001 1.001 0 00-1.29-.049L5.382 7.724a1 1 0 00-.049 1.29l3.52 3.52L5.382 16.276a1 1 0 00.049 1.29l2.296 2.296a1.001 1.001 0 001.29.049L12 13.34l2.296 2.296a1.001 1.001 0 001.29.049l3.52-3.52a1 1 0 00.049-1.29l-2.296-2.296z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Instant & Accurate Responses</h3>
+                    <p class="text-gray-600">Our AI agents provide immediate and precise answers to common customer
+                        questions, reducing wait times and improving customer experience.</p>
+                </div>
+                <div
+                    class="flex flex-col items-center text-center p-6 bg-gray-50 rounded-lg shadow-sm hover:shadow-md transition duration-300 hover-grow">
+                    <div class="p-3 bg-indigo-100 rounded-full mb-4">
+                        <svg class="w-8 h-8 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Seamless Integrations</h3>
+                    <p class="text-gray-600">Easily connect AutoReply AI with your existing CRM, help desk, and
+                        communication platforms for a unified workflow.</p>
+                </div>
+                <div
+                    class="flex flex-col items-center text-center p-6 bg-gray-50 rounded-lg shadow-sm hover:shadow-md transition duration-300 hover-grow">
+                    <div class="p-3 bg-indigo-100 rounded-full mb-4">
+                        <svg class="w-8 h-8 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">24/7 Availability</h3>
+                    <p class="text-gray-600">Your customers get support around the clock, even when your team is
+                        offline, ensuring no inquiry goes unanswered.</p>
+                </div>
+                <div
+                    class="flex flex-col items-center text-center p-6 bg-gray-50 rounded-lg shadow-sm hover:shadow-md transition duration-300 hover-grow">
+                    <div class="p-3 bg-indigo-100 rounded-full mb-4">
+                        <svg class="w-8 h-8 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.525.424 1.353.64 1.724 1.066z">
+                            </path>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Customizable Workflows</h3>
+                    <p class="text-gray-600">Tailor AI responses and workflows to perfectly match your brand's voice and
+                        specific business needs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="py-16 md:py-24 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Simple Steps to Enhanced Support</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+                <div
+                    class="flex flex-col items-center text-center p-6 bg-white rounded-lg shadow-md hover:shadow-lg transition duration-300 hover-grow">
+                    <div
+                        class="w-16 h-16 flex items-center justify-center bg-indigo-600 text-white text-3xl font-bold rounded-full mb-4">
+                        1</div>
+                    <h3 class="text-xl font-semibold mb-2">Sign Up & Integrate</h3>
+                    <p class="text-gray-600">Quickly create an account and connect AutoReply AI to your existing
+                        customer service platforms.</p>
+                </div>
+                <div
+                    class="flex flex-col items-center text-center p-6 bg-white rounded-lg shadow-md hover:shadow-lg transition duration-300 hover-grow">
+                    <div
+                        class="w-16 h-16 flex items-center justify-center bg-indigo-600 text-white text-3xl font-bold rounded-full mb-4">
+                        2</div>
+                    <h3 class="text-xl font-semibold mb-2">Train Your AI Agent</h3>
+                    <p class="text-gray-600">Provide your AI agent with your FAQs, knowledge base, and brand guidelines
+                        to ensure accurate and consistent responses.</p>
+                </div>
+                <div
+                    class="flex flex-col items-center text-center p-6 bg-white rounded-lg shadow-md hover:shadow-lg transition duration-300 hover-grow">
+                    <div
+                        class="w-16 h-16 flex items-center justify-center bg-indigo-600 text-white text-3xl font-bold rounded-full mb-4">
+                        3</div>
+                    <h3 class="text-xl font-semibold mb-2">Deploy & Monitor</h3>
+                    <p class="text-gray-600">Launch your AI agent and watch it handle inquiries, while you monitor
+                        performance and make continuous improvements.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-16 md:py-24 bg-gradient-to-r from-indigo-700 to-purple-600 text-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">What Our Customers Say</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div
+                    class="bg-white text-gray-800 p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300 hover-grow">
+                    <p class="italic mb-4">"AutoReply AI has been a game-changer for our e-commerce store. We've seen a
+                        30% reduction in support tickets, freeing up our team to focus on more complex issues. Customer
+                        satisfaction has never been higher!"</p>
+                    <p class="font-semibold">- Sarah J., Owner of "TrendBoutique"</p>
+                </div>
+                <div
+                    class="bg-white text-gray-800 p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300 hover-grow">
+                    <p class="italic mb-4">"As a local service business, we used to struggle with after-hours inquiries.
+                        AutoReply AI now handles everything seamlessly, ensuring no lead is missed. It truly saves us 20
+                        hours a week on manual tasks!"</p>
+                    <p class="font-semibold">- Mark T., Manager at "Swift Plumbing"</p>
+                </div>
+                <div
+                    class="bg-white text-gray-800 p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300 hover-grow">
+                    <p class="italic mb-4">"We're a small law firm, and every minute counts. AutoReply AI quickly
+                        answers common client questions, allowing our legal team to dedicate more time to critical
+                        casework. An indispensable tool!"</p>
+                    <p class="font-semibold">- Emily R., Partner at "Lex Advisors"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-16 md:py-24 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Affordable Plans for Every Business</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <!-- Starter Tier -->
+                <div
+                    class="bg-white rounded-lg shadow-lg p-8 flex flex-col justify-between border-t-4 border-indigo-600 hover:shadow-xl transition duration-300 hover-grow">
+                    <div>
+                        <h3 class="text-2xl font-bold text-center mb-4">Starter</h3>
+                        <p class="text-center text-gray-600 mb-6">Perfect for small businesses getting started.</p>
+                        <p class="text-center text-5xl font-extrabold mb-6">$49<span
+                                class="text-xl font-medium text-gray-500">/month</span></p>
+                        <ul class="text-left space-y-3 mb-8">
+                            <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2" fill="currentColor"
+                                    viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                                        clip-rule="evenodd"></path>
+                                </svg> 1 AI Agent</li>
+                            <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2" fill="currentColor"
+                                    viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                                        clip-rule="evenodd"></path>
+                                </svg> 500 Inquiries/Month</li>
+                            <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2" fill="currentColor"
+                                    viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                                        clip-rule="evenodd"></path>
+                                </svg> Email Support</li>
+                        </ul>
+                    </div>
+                    <a href="#"
+                        class="block w-full text-center bg-indigo-600 text-white px-6 py-3 rounded-md hover:bg-indigo-700 transition duration-300 hover-grow">Choose
+                        Starter</a>
+                </div>
+
+                <!-- Pro Tier -->
+                <div
+                    class="bg-white rounded-lg shadow-lg p-8 flex flex-col justify-between border-t-4 border-purple-600 hover:shadow-xl transition duration-300 hover-grow scale-105 relative z-10">
+                    <div>
+                        <h3 class="text-2xl font-bold text-center mb-4">Pro</h3>
+                        <p class="text-center text-gray-600 mb-6">Ideal for growing businesses needing more power.</p>
+                        <p class="text-center text-5xl font-extrabold mb-6">$99<span
+                                class="text-xl font-medium text-gray-500">/month</span></p>
+                        <ul class="text-left space-y-3 mb-8">
+                            <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2" fill="currentColor"
+                                    viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                                        clip-rule="evenodd"></path>
+                                </svg> 3 AI Agents</li>
+                            <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2" fill="currentColor"
+                                    viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                                        clip-rule="evenodd"></path>
+                                </svg> 5,000 Inquiries/Month</li>
+                            <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2" fill="currentColor"
+                                    viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                                        clip-rule="evenodd"></path>
+                                </svg> Priority Email Support</li>
+                            <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2" fill="currentColor"
+                                    viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                                        clip-rule="evenodd"></path>
+                                </svg> Basic Integrations</li>
+                        </ul>
+                    </div>
+                    <a href="#"
+                        class="block w-full text-center bg-purple-600 text-white px-6 py-3 rounded-md hover:bg-purple-700 transition duration-300 hover-grow">Choose
+                        Pro</a>
+                </div>
+
+                <!-- Enterprise Tier -->
+                <div
+                    class="bg-white rounded-lg shadow-lg p-8 flex flex-col justify-between border-t-4 border-indigo-600 hover:shadow-xl transition duration-300 hover-grow">
+                    <div>
+                        <h3 class="text-2xl font-bold text-center mb-4">Enterprise</h3>
+                        <p class="text-center text-gray-600 mb-6">Custom solutions for large organizations.</p>
+                        <p class="text-center text-5xl font-extrabold mb-6">Custom</p>
+                        <ul class="text-left space-y-3 mb-8">
+                            <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2" fill="currentColor"
+                                    viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                                        clip-rule="evenodd"></path>
+                                </svg> Unlimited AI Agents</li>
+                            <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2" fill="currentColor"
+                                    viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                                        clip-rule="evenodd"></path>
+                                </svg> Unlimited Inquiries</li>
+                            <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2" fill="currentColor"
+                                    viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                                        clip-rule="evenodd"></path>
+                                </svg> Dedicated Account Manager</li>
+                            <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2" fill="currentColor"
+                                    viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                                        clip-rule="evenodd"></path>
+                                </svg> Advanced Integrations & API</li>
+                            <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2" fill="currentColor"
+                                    viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                                        clip-rule="evenodd"></path>
+                                </svg> Onboarding & Training</li>
+                        </ul>
+                    </div>
+                    <a href="#contact"
+                        class="block w-full text-center bg-indigo-600 text-white px-6 py-3 rounded-md hover:bg-indigo-700 transition duration-300 hover-grow">Contact
+                        Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4 max-w-lg">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Get in Touch</h2>
+            <form id="contactForm" class="bg-gray-50 p-8 rounded-lg shadow-lg">
+                <div class="mb-6">
+                    <label for="name" class="block text-gray-700 text-sm font-bold mb-2">Name</label>
+                    <input type="text" id="name" name="name"
+                        class="shadow appearance-none border rounded w-full py-3 px-4 text-gray-700 leading-tight focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                        required>
+                </div>
+                <div class="mb-6">
+                    <label for="email" class="block text-gray-700 text-sm font-bold mb-2">Email</label>
+                    <input type="email" id="email" name="email"
+                        class="shadow appearance-none border rounded w-full py-3 px-4 text-gray-700 leading-tight focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                        required>
+                </div>
+                <div class="mb-6">
+                    <label for="message" class="block text-gray-700 text-sm font-bold mb-2">Message</label>
+                    <textarea id="message" name="message" rows="5"
+                        class="shadow appearance-none border rounded w-full py-3 px-4 text-gray-700 leading-tight focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                        required></textarea>
+                </div>
+                <button type="submit"
+                    class="w-full bg-indigo-600 text-white font-bold py-3 px-4 rounded-md hover:bg-indigo-700 transition duration-300 hover-grow focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2">Send
+                    Message</button>
+                <div id="successMessage" class="mt-6 p-4 bg-green-100 text-green-700 rounded-md hidden">
+                    Thank you for your message! We'll get back to you shortly.
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="bg-gray-800 text-white py-10">
+        <div class="container mx-auto text-center px-4">
+            <div class="flex justify-center space-x-6 mb-6">
+                <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.
